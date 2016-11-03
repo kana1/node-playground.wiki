@@ -19,3 +19,11 @@ or
 `node app.js`
 
 the app will be running in `http://localhost:3000`
+
+The app will contain [HTTP routes](https://expressjs.com/en/guide/routing.html)
+`http://localhost:3000/polls`
+
+Following HTTP routes are used to handle the workings of the application.
+
+    *GET /polls – Should return all polls.
+    *POST /polls – Should create new poll.
