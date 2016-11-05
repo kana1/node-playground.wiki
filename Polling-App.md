@@ -27,3 +27,5 @@ Following HTTP routes are used to handle the workings of the application.
 
     *GET /polls – Should return all polls.
     *POST /polls – Should create new poll.
+
+more details have to be added..
