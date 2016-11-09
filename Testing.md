@@ -30,7 +30,7 @@ You need to provide description of unit test using “describe” function and u
 
 ### How to run tests
 
-first go to projectfolder
+first go to project folder
 then type:
 
 `node_modules\.bin\mocha -u exports test\api-test\*`
