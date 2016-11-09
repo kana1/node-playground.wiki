@@ -2,6 +2,14 @@
 
 Basic polling app using Nodejs.
 
+In this application will let user to
+
+    * Create new poll with multiple choices.
+    * Allow user to vote.
+    * Show the vote count updates live.
+    * Ability to view aggregated report of the poll
+
+
 ### Technologies used
 * [Nodejs](https://nodejs.org/en/)
 * [Express](http://expressjs.com/)
