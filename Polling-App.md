@@ -14,11 +14,11 @@ In this application will let user to
 * [Nodejs](https://nodejs.org/en/)
 * [Express](http://expressjs.com/)
 * [socket.io](http://socket.io/)
-* [RethinkDB](https://www.rethinkdb.com/)
+* ~~[RethinkDB](https://www.rethinkdb.com/)~~ [MongoDB](https://mongodb.com/)
 
 ### Setting up the dev environment
 *to set the dependencies
-`npm install --save express rethinkdb socket.io async body-parser`
+`npm install --save express mongoose socket.io async body-parser`
 or
 `npm install`
 
