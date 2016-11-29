@@ -1,4 +1,4 @@
-* [Home](../)
+* [Home](/wiki)
 * [Testing](../Testing)
   * [Test cases](../Test-Cases)
 * [Theory](../Theory)
