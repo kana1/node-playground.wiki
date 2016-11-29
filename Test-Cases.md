@@ -1,1 +1,1 @@
-[TC0001](https://github.com/kana1/node-playground/wiki/TC_0001) : Return to home page
+[TC_0001](https://github.com/kana1/node-playground/wiki/TC_0001) : Return to home page
