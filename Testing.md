@@ -33,4 +33,4 @@ You need to provide description of unit test using “describe” function and u
 first go to project folder
 then type:
 
-`node_modules\.bin\mocha -u exports test\api-test\*`
+`node_modules\.bin\mocha -u exports test\api-test\*` or `npm test`
