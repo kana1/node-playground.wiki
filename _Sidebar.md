@@ -1,4 +1,5 @@
 * [Testing](Testing)
   * [Test cases](Test-Cases)
 * [Theory](Theory)
+  * [Architecture](Polling-App-Architecture)
   * [MongoDb](MongoDB)
